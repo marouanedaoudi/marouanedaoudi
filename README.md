@@ -5,8 +5,8 @@ From March to August 2027, I’ll be in Taiwan for a research internship on opti
 <p align="center">
   <a href="https://marouanedaoudi.github.io/projets/optimal-transport-sinkhorn/#article">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/transport-dark.svg">
-    <img src="assets/transport.svg" width="740" alt="Covariance ellipses along a Bures–Wasserstein geodesic. The highlighted ellipse moves from left to right as time increases.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/transport-blue-dark.svg">
+    <img src="assets/transport-blue.svg" width="740" alt="Covariance ellipses along a Bures–Wasserstein geodesic. The highlighted ellipse moves from left to right as time increases.">
   </picture>
   </a>
   <br>
