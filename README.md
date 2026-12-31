@@ -1,3 +1,5 @@
+## Marouane Daoudi
+
 I’m a second-year master’s student in statistics and data science at the University of Montpellier. My interests are optimal transport, convex optimization and sequential inference.
 
 From March to August 2027, I’ll be in Taiwan for a research internship on optimal transport and information geometry for AI. I’m looking for a PhD position in machine learning starting in autumn 2027.
