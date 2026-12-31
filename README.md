@@ -15,7 +15,5 @@ From March to August 2027, I’ll be in Taiwan for a research internship on opti
 
 <p align="center">
   <a href="https://marouanedaoudi.github.io/"><img src="assets/website.svg" height="33" alt="Website"></a>
-  <a href="https://marouanedaoudi.github.io/notes/"><img src="assets/notes.svg" height="33" alt="Probability notes"></a>
-  <a href="https://marouanedaoudi.github.io/uploads/cv-en.pdf"><img src="assets/cv.svg" height="33" alt="CV (PDF)"></a>
   <a href="https://fr.linkedin.com/in/daoudimarouane"><img src="assets/linkedin.svg" height="33" alt="LinkedIn"></a>
 </p>
