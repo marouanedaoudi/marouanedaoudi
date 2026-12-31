@@ -71,6 +71,6 @@ parts.append('</g>')
 parts.extend([tex(r'\Sigma_0',0,40,120,2.25),tex(r'\Sigma_1',1,756,96,2.25),
               tex(r'\Sigma_t=B_t\Sigma_0 B_t^\top,\qquad B_t=(1-t)I+tA',2,400,232,2.08),
               tex(r'A=\Sigma_0^{-1/2}\bigl(\Sigma_0^{1/2}\Sigma_1\Sigma_0^{1/2}\bigr)^{1/2}\Sigma_0^{-1/2}',3,400,272,2.08),'</svg>'])
-for theme, ink, accent in [('', '#23282e', '#96381b'), ('-dark', '#dde2e8', '#ffb28e')]:
+for theme, ink, accent in [('', '#23282e', '#0969da'), ('-dark', '#dde2e8', '#4493f8')]:
     Path(__file__).with_name('transport'+theme+'.svg').write_text(
         '\n'.join(parts).replace('INK', ink).replace('ACCENT', accent))
